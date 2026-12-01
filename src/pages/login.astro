@@ -1,6 +1,5 @@
 ---
 import BaseHead from '../components/BaseHead.astro';
-import Header from '../components/Header.astro';
 import { SITE_DESCRIPTION } from '../consts';
 ---
 
@@ -10,7 +9,6 @@ import { SITE_DESCRIPTION } from '../consts';
 		<BaseHead title="Login" description={SITE_DESCRIPTION} />
 	</head>
 	<body>
-		<Header />
 		<main>
 			<h1>Login</h1>
 			<form method="POST" action="/login" id="login-form">
